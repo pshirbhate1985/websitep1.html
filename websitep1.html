@@ -1,0 +1,59 @@
+<html>
+    <head>
+        <title>website 1</title>
+        <style>
+            .topnav {
+                background-color: palevioletred;
+                overflow: hidden;
+            }
+            .topnav a{
+                text-decoration: none;
+                font-size:40px;
+                padding: 15px 15px;
+                float: left;
+                text-align: center;
+                color: black;
+            }
+            .topnav a.active {
+                background-color: black;
+                color: beige;
+            }
+            .topnav a:hover {
+                background-color: rgb(0, 0, 0);
+                color: beige;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a href="" class="active">Home</a>
+            <a href="">About</a>
+            <a href="">Style</a>
+            <a href="">Blog</a>
+            <a href="">Contact</a>
+        </div>
+        <section>
+        
+            <img src="image2.jpeg" style="height: 500px;" class="slideshow">
+        
+            <img src="image3.jpeg" style="height: 500px;" class="slideshow">
+
+            <img src="image4.jpeg" style="height: 500px;" class="slideshow">
+        
+            <script>
+                var my_index = 0;
+                slide();
+                function slide() {
+                    var i;
+                    var x = document.getElementsByClassName("slideshow");
+                    for (i = 0; i < x.length; i++) {
+                        x[i].style.display = "none";
+                    }
+                    my_index++;
+                    if (my_index > x.length) { my_index = 1 }
+                    x[my_index - 1].style.display = "block";
+                    setTimeout(slide, 3000);
+                }
+            </script>
+    </body>
+</html>
